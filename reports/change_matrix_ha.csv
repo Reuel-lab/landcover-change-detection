@@ -1,0 +1,6 @@
+from,Water,Forest,Cropland,Grassland,Built-up
+Water,38.91,0.0,1.21,17.63,0.0
+Forest,0.0,111.42,38.66,4.76,0.21
+Cropland,0.02,1.76,155.75,80.9,4.08
+Grassland,0.1,0.0,26.28,363.13,24.62
+Built-up,0.0,0.0,0.0,0.0,30.56

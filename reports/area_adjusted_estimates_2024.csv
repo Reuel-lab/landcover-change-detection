@@ -1,0 +1,6 @@
+class,mapped_area_ha,adjusted_area_ha,ci95_ha,true_area_ha,truth_within_ci
+Water,39.03,37.08,1.68,37.25,True
+Forest,113.18,106.34,7.45,109.15,True
+Cropland,221.9,238.97,25.87,254.08,True
+Grassland,466.42,459.33,24.94,440.79,True
+Built-up,59.47,58.28,1.64,58.73,True

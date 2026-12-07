@@ -1,0 +1,6 @@
+mapped \ reference,Water,Forest,Cropland,Grassland,Built-up
+Water,95,0,0,5,0
+Forest,0,92,8,0,0
+Cropland,0,1,91,8,0
+Grassland,0,0,6,94,0
+Built-up,0,0,0,2,98

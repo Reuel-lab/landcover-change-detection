@@ -1,0 +1,6 @@
+class,users_accuracy,producers_accuracy
+Water,0.95,1.0
+Forest,0.92,0.9892
+Cropland,0.91,0.8667
+Grassland,0.94,0.8624
+Built-up,0.98,1.0
