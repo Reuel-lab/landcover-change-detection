@@ -1,0 +1,76 @@
+{
+  "grid": {
+    "rows": 300,
+    "cols": 300,
+    "pixel_size_m": 10.0
+  },
+  "years": [
+    2018,
+    2024
+  ],
+  "classes": {
+    "Water": "#2b6cb0",
+    "Forest": "#276749",
+    "Cropland": "#d69e2e",
+    "Grassland": "#9ae6b4",
+    "Built-up": "#c53030"
+  },
+  "change_classes": {
+    "Water loss": "#3182ce",
+    "Forest loss": "#2f855a",
+    "New built-up": "#c53030",
+    "Other change": "#a0aec0"
+  },
+  "accuracy": [
+    {
+      "year": 2018,
+      "sample_size": 500,
+      "overall_accuracy": 0.924,
+      "kappa": 0.905
+    },
+    {
+      "year": 2024,
+      "sample_size": 500,
+      "overall_accuracy": 0.94,
+      "kappa": 0.925
+    }
+  ],
+  "areas_ha": [
+    {
+      "class": "Water",
+      "2018": 57.8,
+      "2024": 39.0,
+      "change_ha": -18.7,
+      "change_pct": -32.4
+    },
+    {
+      "class": "Forest",
+      "2018": 155.0,
+      "2024": 113.2,
+      "change_ha": -41.9,
+      "change_pct": -27.0
+    },
+    {
+      "class": "Cropland",
+      "2018": 242.5,
+      "2024": 221.9,
+      "change_ha": -20.6,
+      "change_pct": -8.5
+    },
+    {
+      "class": "Grassland",
+      "2018": 414.1,
+      "2024": 466.4,
+      "change_ha": 52.3,
+      "change_pct": 12.6
+    },
+    {
+      "class": "Built-up",
+      "2018": 30.6,
+      "2024": 59.5,
+      "change_ha": 28.9,
+      "change_pct": 94.6
+    }
+  ],
+  "vegetation_loss_ha": 69.8
+}
